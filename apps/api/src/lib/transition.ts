@@ -13,9 +13,9 @@ import {
 export interface TransitionInput {
   subletId: string;
   toStatus: SubletStatus;
-  actorId?: string;
-  reason?: string;
-  metadata?: Record<string, unknown>;
+  actorId?: string | null;
+  reason?: string | null;
+  metadata?: Record<string, unknown> | null;
 }
 
 export async function transitionSublet(input: TransitionInput) {

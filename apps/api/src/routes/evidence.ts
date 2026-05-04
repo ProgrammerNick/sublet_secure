@@ -97,7 +97,7 @@ evidenceRouter.post('/confirm', async (c) => {
       await transitionSublet({
         subletId: sublet.id,
         toStatus: 'ACTIVE',
-        actorId: updated.uploaderId ?? undefined,
+        actorId: updated.uploaderId,
         reason: 'MOVE_IN evidence uploaded',
         metadata: { evidenceId: updated.id },
       });
@@ -105,7 +105,7 @@ evidenceRouter.post('/confirm', async (c) => {
       await transitionSublet({
         subletId: sublet.id,
         toStatus: 'PENDING_RELEASE',
-        actorId: updated.uploaderId ?? undefined,
+        actorId: updated.uploaderId,
         reason: 'MOVE_OUT evidence uploaded',
         metadata: { evidenceId: updated.id },
       });
