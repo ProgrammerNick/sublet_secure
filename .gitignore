@@ -1,0 +1,27 @@
+node_modules/
+dist/
+build/
+.next/
+.turbo/
+.cache/
+*.tsbuildinfo
+
+# env
+.env
+.env.local
+.env.*.local
+
+# logs
+*.log
+npm-debug.log*
+
+# editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# drizzle
+drizzle/meta/
+*.db
+*.sqlite
